@@ -4,9 +4,9 @@
 
 # HorseAI
 
-### Modern Local AI powered by WebLLM & WebGPU
+### IA Local Moderna impulsada por WebLLM y WebGPU
 
-Run large language models directly in your browser with zero backend.
+Ejecuta modelos de lenguaje de gran tamaño directamente en tu navegador, sin necesidad de un servidor.
 
 </td>
 </tr>
@@ -15,86 +15,86 @@ Run large language models directly in your browser with zero backend.
 <br>
 
 <a href="https://github.com/TheNotMichi/HorseAI">
-<img src="https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white">
+<img src="https://img.shields.io/badge/Repositorio-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
 
 <a href="#features">
-<img src="https://img.shields.io/badge/Features-f97316?style=for-the-badge">
+<img src="https://img.shields.io/badge/Características-f97316?style=for-the-badge">
 </a>
 
 <a href="#installation">
-<img src="https://img.shields.io/badge/Installation-2563eb?style=for-the-badge&logo=windows-terminal&logoColor=white">
+<img src="https://img.shields.io/badge/Instalación-2563eb?style=for-the-badge&logo=windows-terminal&logoColor=white">
 </a>
 
 <a href="#license">
-<img src="https://img.shields.io/badge/License-MIT-22c55e?style=for-the-badge">
+<img src="https://img.shields.io/badge/Licencia-MIT-22c55e?style=for-the-badge">
 </a>
 
 </div>
 
 ---
 
-# Overview
+# Descripción General
 
-HorseAI is a modern AI chat application that runs large language models directly in your browser using **WebLLM** and **WebGPU**.
+HorseAI es una moderna aplicación de chat con inteligencia artificial que ejecuta modelos de lenguaje de gran tamaño directamente en tu navegador utilizando **WebLLM** y **WebGPU**.
 
-Everything runs locally on your device.
+Todo el procesamiento se realiza localmente en tu dispositivo.
 
-* No backend
-* No API keys
-* No cloud processing
-
----
-
-# Features
-
-| Feature              | Description                                                    |
-| -------------------- | -------------------------------------------------------------- |
-| Local AI             | Execute models locally using WebGPU.                           |
-| Multi-Chat           | Manage multiple conversations simultaneously.                  |
-| Multiple Models      | Switch between different WebLLM models.                        |
-| Streaming            | Generate responses in real time.                               |
-| Conversation History | Chats are automatically saved.                                 |
-| Modern UI            | Clean and responsive interface.                                |
-| Custom Models        | Add your own compatible WebLLM models.                         |
-| Lightweight Launcher | Starts a local server and opens the application automatically. |
+* Sin servidor (backend)
+* Sin claves de API
+* Sin procesamiento en la nube
 
 ---
 
-# Installation
+# Características
 
-Clone the repository.
+| Característica | Descripción |
+| -------------- | ----------- |
+| IA Local | Ejecuta modelos localmente mediante WebGPU. |
+| Múltiples Chats | Administra varias conversaciones al mismo tiempo. |
+| Múltiples Modelos | Cambia fácilmente entre distintos modelos compatibles con WebLLM. |
+| Respuestas en Tiempo Real | Genera respuestas mediante streaming en tiempo real. |
+| Historial de Conversaciones | Los chats se guardan automáticamente. |
+| Interfaz Moderna | Diseño limpio, moderno y adaptable. |
+| Modelos Personalizados | Agrega tus propios modelos compatibles con WebLLM. |
+| Lanzador Ligero | Inicia un servidor local y abre la aplicación automáticamente. |
+
+---
+
+# Instalación
+
+Clona el repositorio.
 
 ```bash
 git clone https://github.com/TheNotMichi/HorseAI.git
 cd HorseAI
 ```
 
-Start HorseAI.
+Inicia HorseAI.
 
 ```bash
 python launch.py
 ```
 
-The launcher automatically starts a local server and opens the application in your default web browser.
+El lanzador iniciará automáticamente un servidor local y abrirá la aplicación en tu navegador web predeterminado.
 
 ---
 
-# Requirements
+# Requisitos
 
-| Component | Version                 |
-| --------- | ----------------------- |
-| Python    | 3.8+                    |
-| Browser   | WebGPU compatible       |
-| Platform  | Windows, Linux or macOS |
+| Componente | Versión |
+| ---------- | ------- |
+| Python | 3.8 o superior |
+| Navegador | Compatible con WebGPU |
+| Plataforma | Windows, Linux o macOS |
 
 ---
 
-# Technologies
+# Tecnologías
 
 * HTML5
 * CSS3
-* JavaScript (ES Modules)
+* JavaScript (Módulos ES)
 * WebLLM
 * WebGPU
 * Tailwind CSS
@@ -102,7 +102,7 @@ The launcher automatically starts a local server and opens the application in yo
 
 ---
 
-# Project Structure
+# Estructura del Proyecto
 
 ```text
 HorseAI/
@@ -114,14 +114,14 @@ HorseAI/
 
 ---
 
-# License
+# Licencia
 
-This project is licensed under the MIT License.
+Este proyecto está distribuido bajo la licencia MIT.
 
 ---
 
 <div align="center">
 
-Made with ❤️ by **TheNotMichi**
+Hecho con ❤️ por **TheNotMichi**
 
 </div>
